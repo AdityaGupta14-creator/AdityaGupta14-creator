@@ -1,81 +1,57 @@
+<div align="center">
 
-<h1 align="center">Hi, I'm Aditya Gupta 👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=180&section=header&text=Aditya%20Gupta&fontColor=ffffff&fontSize=48&fontAlignY=38" width="100%" alt="Aditya Gupta" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Solve+Problems" alt="Typing SVG" />
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Exploring+AI+%26+Machine+Learning;Building+Projects+That+Solve+Problems)](https://github.com/AdityaGupta14-creator)
 
-<p align="center">
-  Building practical software, exploring new technologies, and learning by creating.
-</p>
+**Second-year Electronics and Computer Science student at Vidyalankar Institute of Technology, Mumbai**
 
----
+🎯 **Open to software development internships**
 
-## 👨‍💻 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/AdityaGupta14-creator)
+<!-- Add your profile link, then remove these comment markers:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+-->
 
-- 🎓 Electronics and Computer Science Engineering student
-- 💻 Interested in Full Stack Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Building practical projects and participating in hackathons
-- 🌱 Interested in open-source development and continuous learning
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,python,mongodb,postgres,git,github,html,css&perline=7" alt="Tech Stack" />
-</p>
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔹 VERITY — Academic Integrity Engine
+### 🏆 ResQNet
+**Winner, E-Cell Eureka 2026**
 
-An offline-first academic integrity platform that detects textual similarity using exact, fuzzy, and semantic matching.
+### 🔧 [Kaktus: Web-Based Hardware IDE](https://github.com/AdityaGupta14-creator/final-kaktus)
+A browser-based environment that simplifies component selection, circuit building and Arduino workflows.
 
-### 🔹 Kaktus — Web-Based Hardware IDE
+### 🧬 [Q-Sentinel: Quantum ML for TB Diagnostics](https://github.com/AdityaGupta14-creator/QML-Solution)
+An 8-qubit variational quantum classifier benchmarked against classical models, with chest X-ray zone analysis.
 
-A web-based hardware development environment designed to simplify component selection, circuit building, and Arduino workflows.
-
-### 🔹 Q-Sentinel — Quantum Machine Learning
-
-A project exploring quantum machine learning with practical implementation and fallback handling.
+### 🔍 VERITY: Academic Integrity Engine
+An offline-first platform that detects textual similarity using exact, fuzzy and semantic matching.
 
 ---
 
+## 🛠️ Tech Stack
 
+<div align="center">
 
-## 📊 GitHub Statistics
+![Tech Stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,fastapi,mongodb,postgres,git,github,html,css&perline=7)
 
-<p align="center">
-  <img src="./profile/stats.svg" width="48%" alt="GitHub Stats"/>
-  <img src="./profile/top-langs.svg" width="48%" alt="Top Languages"/>
-</p>
+</div>
 
-<p align="center">
-  <img src="./profile/streak.svg" width="65%" alt="GitHub Streak"/>
-</p>
+---
 
-<h2>🐍 Contribution Activity</h2>
+## 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AdityaGupta14-creator/AdityaGupta14-creator/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
+<div align="center">
 
+<img src="profile/stats.svg" alt="GitHub stats" height="165" />
+<img src="profile/top-langs.svg" alt="Top languages" height="165" />
 
-## 🤝 Connect With Me
+![Contribution Snake](https://raw.githubusercontent.com/AdityaGupta14-creator/AdityaGupta14-creator/output/github-contribution-grid-snake-dark.svg)
 
-<p align="center">
-  <a href="https://github.com/AdityaGupta14-creator">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=100&section=footer" width="100%" alt="" />
 
-<p align="center">
-  Thanks for visiting my profile! ⭐
-</p>
+</div>
